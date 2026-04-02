@@ -1,0 +1,22 @@
+#include<stdio.h>
+#include<string.h>
+int main() {
+char str1[20], str2[20], copystr[20];
+int cmp, len;
+printf("enter the first string:");
+scanf("%s", str1);
+printf("enter the second string:");
+scanf("%s", str2);
+len = strlen(str1);
+printf("the string length is: %d\n", len);
+strcpy(copystr, str1);
+printf("the copied string is:%s\n", copystr);
+cmp = strcmp(str1, str2);
+if (cmp == 0)
+printf("the strings are equal\n");
+else
+printf("the strings are not equal\n");
+strcat(str1, str2);
+printf("after concatenation: %s\n", str1);
+return 0;
+}
